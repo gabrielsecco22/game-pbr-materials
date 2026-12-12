@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "library": "game-pbr-materials",
+  "license": "MIT",
+  "authoring": {
+    "application": "Blender",
+    "version": "4.5 LTS"
+  },
+  "normal_convention": "tangent-space OpenGL (+Y)",
+  "roughness_metallic_channels": {
+    "R": "1.0",
+    "G": "roughness",
+    "B": "metallic"
+  },
+  "assets": [
+    {
+      "id": "cast-concrete",
+      "kind": "pbr_material",
+      "label": "Cast Concrete",
+      "description": "Neutral concrete with mottling and small pores.",
+      "blender": {
+        "path": "library/surface-materials.blend",
+        "material": "Cast Concrete"
+      },
+      "glb": "exports/cast-concrete.glb",
+      "maps": {
+        "base_color": {
+          "path": "textures/cast-concrete/base_color.png",
+          "color_space": "sRGB"
+        },
+        "normal": {
+          "path": "textures/cast-concrete/normal.png",
+          "color_space": "Non-Color"
+        },
+        "roughness_metallic": {
+          "path": "textures/cast-concrete/roughness_metallic.png",
+          "color_space": "Non-Color"
+        }
+      },
+      "resolution_px": [
+        512,
+        512
+      ],
+      "tileable": true
+    },
+    {
+      "id": "oiled-wood",
+      "kind": "pbr_material",
+      "label": "Oiled Wood",
+      "description": "Warm wood with directional grain and a low sheen.",
+      "blender": {
+        "path": "library/surface-materials.blend",
+        "material": "Oiled Wood"
+      },
+      "glb": "exports/oiled-wood.glb",
+      "maps": {
+        "base_color": {
+          "path": "textures/oiled-wood/base_color.png",
+          "color_space": "sRGB"
+        },
+        "normal": {
+          "path": "textures/oiled-wood/normal.png",
+          "color_space": "Non-Color"
+        },
+        "roughness_metallic": {
+          "path": "textures/oiled-wood/roughness_metallic.png",
+          "color_space": "Non-Color"
+        }
+      },
+      "resolution_px": [
+        512,
+        512
+      ],
+      "tileable": true
+    },
+    {
+      "id": "brushed-steel",
+      "kind": "pbr_material",
+      "label": "Brushed Steel",
+      "description": "Cool metal with directional roughness variation.",
+      "blender": {
+        "path": "library/surface-materials.blend",
+        "material": "Brushed Steel"
+      },
+      "glb": "exports/brushed-steel.glb",
+      "maps": {
+        "base_color": {
+          "path": "textures/brushed-steel/base_color.png",
+          "color_space": "sRGB"
+        },
+        "normal": {
+          "path": "textures/brushed-steel/normal.png",
+          "color_space": "Non-Color"
+        },
+        "roughness_metallic": {
+          "path": "textures/brushed-steel/roughness_metallic.png",
+          "color_space": "Non-Color"
+        }
+      },
+      "resolution_px": [
+        512,
+        512
+      ],
+      "tileable": true
+    }
+  ]
+}
