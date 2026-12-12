@@ -1,15 +1,30 @@
 # Game PBR Materials
 
-Three original tileable PBR surface materials for 3D games. Each surface includes
+Eight original tileable PBR surface materials for 3D games. Each surface includes
 editable Blender nodes, 512 × 512 PNG maps and an example GLB with embedded maps.
 
-![Concrete, wood and steel shader spheres rendered in Blender](preview.png)
+![Concrete, wood, steel, marine paint, diamond plate, tidal sand, safety canvas and hull coating](preview.png)
 
 | Material | Map folder | Example GLB |
 | --- | --- | --- |
 | Cast Concrete | [PNG maps](textures/cast-concrete) | [Concrete sample](exports/cast-concrete.glb) |
 | Oiled Wood | [PNG maps](textures/oiled-wood) | [Wood sample](exports/oiled-wood.glb) |
 | Brushed Steel | [PNG maps](textures/brushed-steel) | [Steel sample](exports/brushed-steel.glb) |
+| Weathered Marine Paint | [PNG maps](textures/weathered-marine-paint) | [Paint sample](exports/weathered-marine-paint.glb) |
+| Diamond Plate | [PNG maps](textures/diamond-plate) | [Plate sample](exports/diamond-plate.glb) |
+| Tidal Sand | [PNG maps](textures/tidal-sand) | [Sand sample](exports/tidal-sand.glb) |
+| Safety Canvas | [PNG maps](textures/safety-canvas) | [Fabric sample](exports/safety-canvas.glb) |
+| Hull Coating | [PNG maps](textures/hull-coating) | [Hull sample](exports/hull-coating.glb) |
+
+Weathered Marine Paint combines chipped blue paint, exposed red primer, rust and
+bare steel. Its generated wear mask controls the color, roughness, metallic
+response and relief together. Adjust the thresholds in `marine_paint()` to
+vary how much of each layer shows through.
+
+For Hull Coating, align the algae band near V = 0.55 in Blender. Map the hull
+once vertically and repeat along U to keep a single waterline. For the deck
+plate and woven fabric, try one UV tile per 32 cm and 3.2 cm respectively.
+All relief is encoded in the normal maps.
 
 ## Use in Blender
 
@@ -51,7 +66,8 @@ blender --background --factory-startup --python-exit-code 1 --python tools/build
 ```
 
 See [Game 3D Models](https://github.com/gabrielsecco22/game-3d-models) for
-modular meshes to use with these materials.
+meshes and the [research index](https://github.com/gabrielsecco22/game-3d-models/tree/main/research)
+for sources on marine coatings, fouling and ship parts.
 
 The materials, texture maps, scripts and preview in this repository are licensed
 under [MIT](LICENSE).

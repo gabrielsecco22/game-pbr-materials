@@ -102,6 +102,156 @@
         512
       ],
       "tileable": true
+    },
+    {
+      "id": "weathered-marine-paint",
+      "kind": "pbr_material",
+      "label": "Weathered Marine Paint",
+      "description": "Chipped blue paint, red primer, pitted rust and exposed steel.",
+      "blender": {
+        "path": "library/surface-materials.blend",
+        "material": "Weathered Marine Paint"
+      },
+      "glb": "exports/weathered-marine-paint.glb",
+      "maps": {
+        "base_color": {
+          "path": "textures/weathered-marine-paint/base_color.png",
+          "color_space": "sRGB"
+        },
+        "normal": {
+          "path": "textures/weathered-marine-paint/normal.png",
+          "color_space": "Non-Color"
+        },
+        "roughness_metallic": {
+          "path": "textures/weathered-marine-paint/roughness_metallic.png",
+          "color_space": "Non-Color"
+        }
+      },
+      "resolution_px": [
+        512,
+        512
+      ],
+      "tileable": true
+    },
+    {
+      "id": "diamond-plate",
+      "kind": "pbr_material",
+      "label": "Diamond Plate",
+      "description": "Raised steel treads with polished crowns and traces of rust.",
+      "blender": {
+        "path": "library/surface-materials.blend",
+        "material": "Diamond Plate"
+      },
+      "glb": "exports/diamond-plate.glb",
+      "maps": {
+        "base_color": {
+          "path": "textures/diamond-plate/base_color.png",
+          "color_space": "sRGB"
+        },
+        "normal": {
+          "path": "textures/diamond-plate/normal.png",
+          "color_space": "Non-Color"
+        },
+        "roughness_metallic": {
+          "path": "textures/diamond-plate/roughness_metallic.png",
+          "color_space": "Non-Color"
+        }
+      },
+      "resolution_px": [
+        512,
+        512
+      ],
+      "tileable": true
+    },
+    {
+      "id": "tidal-sand",
+      "kind": "pbr_material",
+      "label": "Tidal Sand",
+      "description": "Intertidal ripples with damp troughs and shell fragments.",
+      "blender": {
+        "path": "library/surface-materials.blend",
+        "material": "Tidal Sand"
+      },
+      "glb": "exports/tidal-sand.glb",
+      "maps": {
+        "base_color": {
+          "path": "textures/tidal-sand/base_color.png",
+          "color_space": "sRGB"
+        },
+        "normal": {
+          "path": "textures/tidal-sand/normal.png",
+          "color_space": "Non-Color"
+        },
+        "roughness_metallic": {
+          "path": "textures/tidal-sand/roughness_metallic.png",
+          "color_space": "Non-Color"
+        }
+      },
+      "resolution_px": [
+        512,
+        512
+      ],
+      "tileable": true
+    },
+    {
+      "id": "safety-canvas",
+      "kind": "pbr_material",
+      "label": "Safety Canvas",
+      "description": "Orange ripstop nylon with a woven reinforcement grid.",
+      "blender": {
+        "path": "library/surface-materials.blend",
+        "material": "Safety Canvas"
+      },
+      "glb": "exports/safety-canvas.glb",
+      "maps": {
+        "base_color": {
+          "path": "textures/safety-canvas/base_color.png",
+          "color_space": "sRGB"
+        },
+        "normal": {
+          "path": "textures/safety-canvas/normal.png",
+          "color_space": "Non-Color"
+        },
+        "roughness_metallic": {
+          "path": "textures/safety-canvas/roughness_metallic.png",
+          "color_space": "Non-Color"
+        }
+      },
+      "resolution_px": [
+        512,
+        512
+      ],
+      "tileable": true
+    },
+    {
+      "id": "hull-coating",
+      "kind": "pbr_material",
+      "label": "Hull Coating",
+      "description": "Worn red hull paint with salt deposits and algae along the waterline.",
+      "blender": {
+        "path": "library/surface-materials.blend",
+        "material": "Hull Coating"
+      },
+      "glb": "exports/hull-coating.glb",
+      "maps": {
+        "base_color": {
+          "path": "textures/hull-coating/base_color.png",
+          "color_space": "sRGB"
+        },
+        "normal": {
+          "path": "textures/hull-coating/normal.png",
+          "color_space": "Non-Color"
+        },
+        "roughness_metallic": {
+          "path": "textures/hull-coating/roughness_metallic.png",
+          "color_space": "Non-Color"
+        }
+      },
+      "resolution_px": [
+        512,
+        512
+      ],
+      "tileable": true
     }
   ]
 }
